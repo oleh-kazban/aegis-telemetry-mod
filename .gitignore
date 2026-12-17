@@ -1,0 +1,20 @@
+# Build outputs
+dist/
+*.pbo
+*.bikey
+*.biprivatekey
+*.bisign
+
+# Logs & temp files
+*.log
+.tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
